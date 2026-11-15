@@ -5,7 +5,7 @@
 # NETMIX
 ### The Ultimate Streaming Experience for Movies, TV Shows & Entertainment
 
-[![Release](https://img.shields.io/badge/Release-v1.0.0-E50914?style=for-the-badge&logo=android&logoColor=white)](https://github.com/csbittuzx-oss/netmix-apk-download/releases)
+[![Release](https://img.shields.io/badge/Release-v1.0.2-E50914?style=for-the-badge&logo=android&logoColor=white)](https://github.com/csbittuzx-oss/netmix-apk-download/releases)
 [![Platform](https://img.shields.io/badge/Platform-Android%207.0%2B-blue?style=for-the-badge&logo=android&logoColor=white)](https://github.com/csbittuzx-oss/netmix-apk-download)
 [![Architecture](https://img.shields.io/badge/Arch-Universal%20%7C%20ARM64%20%7C%20ARMv7%20%7C%20x86__64-success?style=for-the-badge)](https://github.com/csbittuzx-oss/netmix-apk-download)
 [![Security](https://img.shields.io/badge/Protected-R8%20%7C%20Anti--Tampering-brightgreen?style=for-the-badge&logo=shield&logoColor=white)](https://github.com/csbittuzx-oss/netmix-apk-download)
@@ -18,14 +18,14 @@
 </a>
 &nbsp;&nbsp;
 <a href="https://github.com/csbittuzx-oss/netmix-apk-download/raw/main/Netmix-latest-arm64.apk">
-  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20DOWNLOAD%20ARM64%20APK%20(36MB)-22232A?style=for-the-badge&logo=android&logoColor=white" height="48" alt="Download ARM64 APK" />
+  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20DOWNLOAD%20ARM64%20APK%20(20MB)-22232A?style=for-the-badge&logo=android&logoColor=white" height="48" alt="Download ARM64 APK" />
 </a>
 
 <br/><br/>
 
 <p>
-  <em>🌐 <strong>Universal APK</strong>: 100% Guaranteed Compatible with All Android Devices (Phones, Tablets, Android TV, Fire TV, Emulators) &bull; Instant Fast-Install (~4s)</em><br/>
-  <em>⚡ <strong>ARM64 APK</strong>: Lightweight 35.9 MB build for modern 64-bit phones & tablets</em>
+  <em>🌐 <strong>Universal APK</strong>: 100% Guaranteed Compatible with All Android Devices (Phones, Tablets, Android TV, Fire TV, Emulators) &bull; Instant Fast-Install</em><br/>
+  <em>⚡ <strong>ARM64 APK</strong>: Ultra-fast 19.6 MB build for modern 64-bit phones & tablets</em>
 </p>
 
 </div>
@@ -38,10 +38,10 @@ Choose the APK build specifically optimized for your device architecture:
 
 | Download Link | Architecture | File Size | Recommended Devices |
 | :--- | :---: | :---: | :--- |
-| [**⬇️ Download Universal APK**](https://github.com/csbittuzx-oss/netmix-apk-download/raw/main/Netmix-latest-universal.apk) *(Latest)* | `Universal` (`arm64` + `armv7` + `x86_64`) | **~98.5 MB** | ⭐ **100% Compatible with All Android Devices** (Phones, Tablets, Android TV, Fire TV, Emulators). Zero setup needed. |
-| [**⬇️ Download ARM64-v8a APK**](https://github.com/csbittuzx-oss/netmix-apk-download/raw/main/Netmix-v1.0.0-arm64-v8a.apk) | `arm64-v8a` (64-bit) | **~35.9 MB** | **All Modern Phones & Tablets** (Samsung, Pixel, OnePlus, Xiaomi, Realme, Nothing) |
-| [**⬇️ Download ARMeabi-v7a APK**](https://github.com/csbittuzx-oss/netmix-apk-download/raw/main/Netmix-v1.0.0-armeabi-v7a.apk) | `armeabi-v7a` (32-bit) | **~32.7 MB** | **Older Android Phones**, Legacy Tablets, 32-bit TV Sticks |
-| [**⬇️ Download x86_64 APK**](https://github.com/csbittuzx-oss/netmix-apk-download/raw/main/Netmix-v1.0.0-x86_64.apk) | `x86_64` (64-bit) | **~40.7 MB** | **PC Emulators** (BlueStacks, LDPlayer, Nox), ChromeOS Chromebooks |
+| [**⬇️ Download Universal APK**](https://github.com/csbittuzx-oss/netmix-apk-download/raw/main/Netmix-latest-universal.apk) *(Latest)* | `Universal` (`arm64` + `armv7` + `x86_64`) | **~48.2 MB** | ⭐ **100% Compatible with All Android Devices** (Phones, Tablets, Android TV, Fire TV, Emulators). Zero setup needed. |
+| [**⬇️ Download ARM64-v8a APK**](https://github.com/csbittuzx-oss/netmix-apk-download/raw/main/Netmix-v1.0.2-arm64-v8a.apk) | `arm64-v8a` (64-bit) | **~19.6 MB** | **All Modern Phones & Tablets** (Samsung, Pixel, OnePlus, Xiaomi, Realme, Nothing) |
+| [**⬇️ Download ARMeabi-v7a APK**](https://github.com/csbittuzx-oss/netmix-apk-download/raw/main/Netmix-v1.0.2-armeabi-v7a.apk) | `armeabi-v7a` (32-bit) | **~19.0 MB** | **Older Android Phones**, Legacy Tablets, 32-bit TV Sticks |
+| [**⬇️ Download x86_64 APK**](https://github.com/csbittuzx-oss/netmix-apk-download/raw/main/Netmix-v1.0.2-x86_64.apk) | `x86_64` (64-bit) | **~20.5 MB** | **PC Emulators** (BlueStacks, LDPlayer, Nox), ChromeOS Chromebooks |
 
 ---
 
@@ -122,11 +122,11 @@ You can verify the cryptographic hash of each downloaded file to ensure it has n
 
 | Filename | SHA-256 Checksum | Architecture |
 | :--- | :--- | :---: |
-| `Netmix-latest-universal.apk` | `5C00DECCE8CFE2F4B80A8DEE5DDE047A43CC320B479FBBC75AB9BD8D6083313F` | **Universal (All Devices)** |
-| `Netmix-v1.0.0-arm64-v8a.apk` | `709E4E7C4779C28B16389A8FB5C6A7A5EA1F77EDD2A011E2AC4E17BB99FE7433` | `arm64-v8a` |
-| `Netmix-latest-arm64.apk` | `709E4E7C4779C28B16389A8FB5C6A7A5EA1F77EDD2A011E2AC4E17BB99FE7433` | `arm64-v8a` |
-| `Netmix-v1.0.0-armeabi-v7a.apk` | `FCF5EB626451584B609F589FF8713DB5FF8FA4EA69F2F2F55172C161AA906994` | `armeabi-v7a` |
-| `Netmix-v1.0.0-x86_64.apk` | `7608A999C5E825FC62D241335E279FF85D326133A2131547DED08394D80DCBF3` | `x86_64` |
+| `Netmix-latest-universal.apk` | `EFFF8FDBCE1F2132D76530B1E75FBD00698E7B0107602714B12D3B7451F0D5A9` | **Universal (All Devices)** |
+| `Netmix-v1.0.2-arm64-v8a.apk` | `439BE41E07199B4E694D500A5174536B45B36B23F8A64D29F770668D24E8DA3D` | `arm64-v8a` |
+| `Netmix-latest-arm64.apk` | `439BE41E07199B4E694D500A5174536B45B36B23F8A64D29F770668D24E8DA3D` | `arm64-v8a` |
+| `Netmix-v1.0.2-armeabi-v7a.apk` | `7FFF12A1CE2271FB2F73F1A2DB520C720DB4F01BF25A8BDAE23200145BA5FCF1` | `armeabi-v7a` |
+| `Netmix-v1.0.2-x86_64.apk` | `7F8B37771F3BAB34720051E8242DA165FCD470F91754F7682287C58F24E92249` | `x86_64` |
 
 ---
 
