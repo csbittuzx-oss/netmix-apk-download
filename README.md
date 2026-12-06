@@ -18,14 +18,14 @@
 </a>
 &nbsp;&nbsp;
 <a href="https://github.com/csbittuzx-oss/netmix-apk-download/raw/main/Netmix-latest-arm64.apk">
-  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20DOWNLOAD%20ARM64%20APK%20(20MB)-22232A?style=for-the-badge&logo=android&logoColor=white" height="48" alt="Download ARM64 APK" />
+  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20DOWNLOAD%20ARM64%20APK%20(19MB)-22232A?style=for-the-badge&logo=android&logoColor=white" height="48" alt="Download ARM64 APK" />
 </a>
 
 <br/><br/>
 
 <p>
   <em>🌐 <strong>Universal APK</strong>: 100% Guaranteed Compatible with All Android Devices (Phones, Tablets, Android TV, Fire TV, Emulators) &bull; Instant Fast-Install</em><br/>
-  <em>⚡ <strong>ARM64 APK</strong>: Ultra-fast 19.6 MB build for modern 64-bit phones & tablets</em>
+  <em>⚡ <strong>ARM64 APK</strong>: Ultra-fast 19.0 MB build for modern 64-bit phones & tablets</em>
 </p>
 
 </div>
@@ -39,9 +39,9 @@ Choose the APK build specifically optimized for your device architecture:
 | Download Link | Architecture | File Size | Recommended Devices |
 | :--- | :---: | :---: | :--- |
 | [**⬇️ Download Universal APK**](https://github.com/csbittuzx-oss/netmix-apk-download/raw/main/Netmix-latest-universal.apk) *(Latest)* | `Universal` (`arm64` + `armv7` + `x86_64`) | **~46.2 MB** | ⭐ **100% Compatible with All Android Devices** (Phones, Tablets, Android TV, Fire TV, Emulators). Zero setup needed. |
-| [**⬇️ Download ARM64-v8a APK**](https://github.com/csbittuzx-oss/netmix-apk-download/raw/main/Netmix-v1.0.2-arm64-v8a.apk) | `arm64-v8a` (64-bit) | **~19.6 MB** | **All Modern Phones & Tablets** (Samsung, Pixel, OnePlus, Xiaomi, Realme, Nothing) |
-| [**⬇️ Download ARMeabi-v7a APK**](https://github.com/csbittuzx-oss/netmix-apk-download/raw/main/Netmix-v1.0.2-armeabi-v7a.apk) | `armeabi-v7a` (32-bit) | **~19.0 MB** | **Older Android Phones**, Legacy Tablets, 32-bit TV Sticks |
-| [**⬇️ Download x86_64 APK**](https://github.com/csbittuzx-oss/netmix-apk-download/raw/main/Netmix-v1.0.2-x86_64.apk) | `x86_64` (64-bit) | **~20.5 MB** | **PC Emulators** (BlueStacks, LDPlayer, Nox), ChromeOS Chromebooks |
+| [**⬇️ Download ARM64-v8a APK**](https://github.com/csbittuzx-oss/netmix-apk-download/raw/main/Netmix-v1.0.2-arm64-v8a.apk) | `arm64-v8a` (64-bit) | **~19.0 MB** | **All Modern Phones & Tablets** (Samsung, Pixel, OnePlus, Xiaomi, Realme, Nothing) |
+| [**⬇️ Download ARMeabi-v7a APK**](https://github.com/csbittuzx-oss/netmix-apk-download/raw/main/Netmix-v1.0.2-armeabi-v7a.apk) | `armeabi-v7a` (32-bit) | **~18.3 MB** | **Older Android Phones**, Legacy Tablets, 32-bit TV Sticks |
+| [**⬇️ Download x86_64 APK**](https://github.com/csbittuzx-oss/netmix-apk-download/raw/main/Netmix-v1.0.2-x86_64.apk) | `x86_64` (64-bit) | **~19.9 MB** | **PC Emulators** (BlueStacks, LDPlayer, Nox), ChromeOS Chromebooks |
 
 ---
 
@@ -123,10 +123,10 @@ You can verify the cryptographic hash of each downloaded file to ensure it has n
 | Filename | SHA-256 Checksum | Architecture |
 | :--- | :--- | :---: |
 | `Netmix-latest-universal.apk` | `6DC0C024A8E5F1D6AA251E53CD41C2354669CD0AB2C14EC8CF8484C76D7DF924` | **Universal (All Devices)** |
-| `Netmix-v1.0.2-arm64-v8a.apk` | `417EFE12C05B46FF3F0B6399F76C37E36DF4EBE5E1FA6260FF07707FB1D6738E` | `arm64-v8a` |
-| `Netmix-latest-arm64.apk` | `417EFE12C05B46FF3F0B6399F76C37E36DF4EBE5E1FA6260FF07707FB1D6738E` | `arm64-v8a` |
-| `Netmix-v1.0.2-armeabi-v7a.apk` | `DF6FE87349A83B1C1C1F42DD2EFA9685A7867E6BDEBA9465E74DD6D0F9E3D8D8` | `armeabi-v7a` |
-| `Netmix-v1.0.2-x86_64.apk` | `CEBE14C025DCF6B11F2D3CA5D4C5E99328A4A38A9B0B85A196FC881FC74E1D49` | `x86_64` |
+| `Netmix-v1.0.2-arm64-v8a.apk` | `EE0367B6F0726E330C421EEB2553EDC050D4A623C11DFC8190B9023F25E0D9C7` | `arm64-v8a` |
+| `Netmix-latest-arm64.apk` | `EE0367B6F0726E330C421EEB2553EDC050D4A623C11DFC8190B9023F25E0D9C7` | `arm64-v8a` |
+| `Netmix-v1.0.2-armeabi-v7a.apk` | `1309AB6036B9FF68E3DC331047D2D8A6A1D5A0C87338EA93C115ED7075FF26B9` | `armeabi-v7a` |
+| `Netmix-v1.0.2-x86_64.apk` | `228EAE268D695E6A47153AAC55C5B69E9B849983A91278680B3FAEF4311BAA09` | `x86_64` |
 
 ---
 
